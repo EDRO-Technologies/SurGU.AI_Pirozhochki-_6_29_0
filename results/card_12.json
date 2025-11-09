@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "source_image": "images/card_12.jpg",
+    "image_name": "card_12.jpg",
+    "processing_date": "2025-11-09T07:47:17.823325",
+    "model_version": "business_card_ner_v1",
+    "text_length": 126,
+    "entities_found": 11
+  },
+  "recognized_text": "Винокуров Сергей Романович старший менеджер © 8 (600) 500-59-% © 81994) 010-33-44 ’_ © Swinokurovercars25.1u (© wowears25.ru х",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "Сергей Романович"
+      ]
+    },
+    "POSITION": {
+      "found": true,
+      "count": 2,
+      "values": [
+        "старший",
+        "менеджер"
+      ]
+    },
+    "ORG": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "Винокуров"
+      ]
+    },
+    "PHONE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "EMAIL": {
+      "found": true,
+      "count": 4,
+      "values": [
+        "8",
+        "©",
+        "Swinokurovercars25.1u",
+        "©"
+      ]
+    },
+    "WEBSITE": {
+      "found": true,
+      "count": 2,
+      "values": [
+        "©",
+        "wowears25.ru"
+      ]
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "81994) 010-33"
+      ]
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "Винокуров",
+      "label": "ORG",
+      "start": 0,
+      "end": 9
+    },
+    {
+      "text": "Сергей Романович",
+      "label": "PERSON",
+      "start": 10,
+      "end": 26
+    },
+    {
+      "text": "старший",
+      "label": "POSITION",
+      "start": 27,
+      "end": 34
+    },
+    {
+      "text": "менеджер",
+      "label": "POSITION",
+      "start": 35,
+      "end": 43
+    },
+    {
+      "text": "8",
+      "label": "EMAIL",
+      "start": 46,
+      "end": 47
+    },
+    {
+      "text": "©",
+      "label": "WEBSITE",
+      "start": 63,
+      "end": 64
+    },
+    {
+      "text": "81994) 010-33",
+      "label": "ADDRESS",
+      "start": 65,
+      "end": 78
+    },
+    {
+      "text": "©",
+      "label": "EMAIL",
+      "start": 85,
+      "end": 86
+    },
+    {
+      "text": "Swinokurovercars25.1u",
+      "label": "EMAIL",
+      "start": 87,
+      "end": 108
+    },
+    {
+      "text": "©",
+      "label": "EMAIL",
+      "start": 110,
+      "end": 111
+    },
+    {
+      "text": "wowears25.ru",
+      "label": "WEBSITE",
+      "start": 112,
+      "end": 124
+    }
+  ]
+}

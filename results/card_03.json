@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "source_image": "images/card_03.jpg",
+    "image_name": "card_03.jpg",
+    "processing_date": "2025-11-09T07:51:49.623102",
+    "model_version": "business_card_ner_v1",
+    "text_length": 206,
+    "entities_found": 6
+  },
+  "recognized_text": "«Патентно-правовая компания «Лаборатория Adeoxama» Врабий Виталий Петрович \"Президент, = Ti: +7 (495) 518 0999 LABORATORIUM. E-mail: info@webpatent.ra ADVOCATUS sewuoebpatent.ru (SEER ISIS я | Е я а | | | Я",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 2,
+      "values": [
+        "Лаборатория Adeoxama",
+        "Врабий Виталий"
+      ]
+    },
+    "POSITION": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "правовая"
+      ]
+    },
+    "ORG": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "PHONE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "+7 (495) 518 0999 LABORATORIUM. E-mail:"
+      ]
+    },
+    "EMAIL": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "info@webpatent.ra"
+      ]
+    },
+    "WEBSITE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "sewuoebpatent.ru"
+      ]
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "правовая",
+      "label": "POSITION",
+      "start": 10,
+      "end": 18
+    },
+    {
+      "text": "Лаборатория Adeoxama",
+      "label": "PERSON",
+      "start": 29,
+      "end": 49
+    },
+    {
+      "text": "Врабий Виталий",
+      "label": "PERSON",
+      "start": 51,
+      "end": 65
+    },
+    {
+      "text": "+7 (495) 518 0999 LABORATORIUM. E-mail:",
+      "label": "PHONE",
+      "start": 93,
+      "end": 132
+    },
+    {
+      "text": "info@webpatent.ra",
+      "label": "EMAIL",
+      "start": 133,
+      "end": 150
+    },
+    {
+      "text": "sewuoebpatent.ru",
+      "label": "WEBSITE",
+      "start": 161,
+      "end": 177
+    }
+  ]
+}

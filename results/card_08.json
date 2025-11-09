@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "source_image": "images/card_08.jpg",
+    "image_name": "card_08.jpg",
+    "processing_date": "2025-11-09T07:56:28.275819",
+    "model_version": "business_card_ner_v1",
+    "text_length": 128,
+    "entities_found": 3
+  },
+  "recognized_text": "Джурук Алексей Сергеевич психотерапевт, коуч, супервизор alexey@dzhuruk, pro +7-902-560-84-67 8 (3952) 95-41-17 www.dzhuruk. pro",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "Джурук Алексей"
+      ]
+    },
+    "POSITION": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ORG": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "+7-902-560"
+      ]
+    },
+    "PHONE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "8 (3952) 95-41-17"
+      ]
+    },
+    "EMAIL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "WEBSITE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "Джурук Алексей",
+      "label": "PERSON",
+      "start": 0,
+      "end": 14
+    },
+    {
+      "text": "+7-902-560",
+      "label": "ORG",
+      "start": 77,
+      "end": 87
+    },
+    {
+      "text": "8 (3952) 95-41-17",
+      "label": "PHONE",
+      "start": 94,
+      "end": 111
+    }
+  ]
+}

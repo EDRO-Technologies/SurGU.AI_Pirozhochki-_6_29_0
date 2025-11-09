@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_image": "images/card_11.jpg",
+    "image_name": "card_11.jpg",
+    "processing_date": "2025-11-09T07:43:55.234519",
+    "model_version": "business_card_ner_v1",
+    "text_length": 146,
+    "entities_found": 4
+  },
+  "recognized_text": "АДМИНИСТРАЦИЯ САХАЛИНСКОЙ ОБЛА_ ПИНЧЕВСКИЙ Аркадий Ильич Вице-губернатор, Руководитель представь ь а 127025, г. Новый Арбат, д. 19, оф. 1132 1-24.",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "Аркадий Ильич"
+      ]
+    },
+    "POSITION": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ORG": {
+      "found": true,
+      "count": 2,
+      "values": [
+        "АДМИНИСТРАЦИЯ САХАЛИНСКОЙ",
+        "ПИНЧЕВСКИЙ"
+      ]
+    },
+    "PHONE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "EMAIL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "WEBSITE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "г. Новый Арбат, д. 19, оф. 1132"
+      ]
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "АДМИНИСТРАЦИЯ САХАЛИНСКОЙ",
+      "label": "ORG",
+      "start": 0,
+      "end": 25
+    },
+    {
+      "text": "ПИНЧЕВСКИЙ",
+      "label": "ORG",
+      "start": 32,
+      "end": 42
+    },
+    {
+      "text": "Аркадий Ильич",
+      "label": "PERSON",
+      "start": 43,
+      "end": 56
+    },
+    {
+      "text": "г. Новый Арбат, д. 19, оф. 1132",
+      "label": "ADDRESS",
+      "start": 109,
+      "end": 140
+    }
+  ]
+}

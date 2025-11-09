@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "source_image": "images/card_09.jpg",
+    "image_name": "card_09.jpg",
+    "processing_date": "2025-11-09T07:38:08.381865",
+    "model_version": "business_card_ner_v1",
+    "text_length": 119,
+    "entities_found": 4
+  },
+  "recognized_text": "Зуфаровна юрист a y Гильмутдинова Гульнара 2 VY >> rw м Wp р Г +7927 485 1222 М д +7965 612 01 51 Е g00durist@gmail.com",
+  "entities": {
+    "PERSON": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "POSITION": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "юрист"
+      ]
+    },
+    "ORG": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "VY >>"
+      ]
+    },
+    "PHONE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "1222"
+      ]
+    },
+    "EMAIL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "WEBSITE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "g00durist@gmail.com"
+      ]
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "юрист",
+      "label": "POSITION",
+      "start": 10,
+      "end": 15
+    },
+    {
+      "text": "VY >>",
+      "label": "ORG",
+      "start": 45,
+      "end": 50
+    },
+    {
+      "text": "1222",
+      "label": "PHONE",
+      "start": 73,
+      "end": 77
+    },
+    {
+      "text": "g00durist@gmail.com",
+      "label": "WEBSITE",
+      "start": 100,
+      "end": 119
+    }
+  ]
+}

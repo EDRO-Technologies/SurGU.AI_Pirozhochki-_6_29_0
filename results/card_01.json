@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "source_image": "images/card_01.jpg",
+    "image_name": "card_01.jpg",
+    "processing_date": "2025-11-09T07:50:25.762877",
+    "model_version": "business_card_ner_v1",
+    "text_length": 167,
+    "entities_found": 3
+  },
+  "recognized_text": "Зигмунд аналит Фрейд Невролог +7 999125 1 99 conv мастные консультации. ‘беседы no Skype Sigmund @freud.com веб п с Фрайберг, Ул. Шлоссер-гассе. 59 ‘психоанализа. О АЕ",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "Зигмунд аналит"
+      ]
+    },
+    "POSITION": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ORG": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "+7"
+      ]
+    },
+    "PHONE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "EMAIL": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "@freud.com"
+      ]
+    },
+    "WEBSITE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "Зигмунд аналит",
+      "label": "PERSON",
+      "start": 0,
+      "end": 14
+    },
+    {
+      "text": "+7",
+      "label": "ORG",
+      "start": 30,
+      "end": 32
+    },
+    {
+      "text": "@freud.com",
+      "label": "EMAIL",
+      "start": 97,
+      "end": 107
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "source_image": "images/card_02.jpg",
+    "image_name": "card_02.jpg",
+    "processing_date": "2025-11-09T07:50:53.534267",
+    "model_version": "business_card_ner_v1",
+    "text_length": 165,
+    "entities_found": 4
+  },
+  "recognized_text": "И иеиир м/т Е OMHAIHKUH ДМИ ТРИЙ 7 Технический директор S TT Рю 77-96 адрес: СТБ; Рыбацкий IAT 7, почта: “LaMtrly@vepoint ги JIT. А, пом. 7 6-H СИТ” ИЛИ yvepoint. ru",
+  "entities": {
+    "PERSON": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "POSITION": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "директор"
+      ]
+    },
+    "ORG": {
+      "found": true,
+      "count": 2,
+      "values": [
+        "ДМИ ТРИЙ",
+        "ИЛИ yvepoint. ru"
+      ]
+    },
+    "PHONE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "СТБ; Рыбацкий IAT 7, почта:"
+      ]
+    },
+    "EMAIL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "WEBSITE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "ДМИ ТРИЙ",
+      "label": "ORG",
+      "start": 24,
+      "end": 32
+    },
+    {
+      "text": "директор",
+      "label": "POSITION",
+      "start": 47,
+      "end": 55
+    },
+    {
+      "text": "СТБ; Рыбацкий IAT 7, почта:",
+      "label": "PHONE",
+      "start": 77,
+      "end": 104
+    },
+    {
+      "text": "ИЛИ yvepoint. ru",
+      "label": "ORG",
+      "start": 149,
+      "end": 165
+    }
+  ]
+}

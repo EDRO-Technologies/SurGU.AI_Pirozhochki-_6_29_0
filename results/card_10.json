@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "source_image": "images/card_10.jpg",
+    "image_name": "card_10.jpg",
+    "processing_date": "2025-11-09T07:42:38.338739",
+    "model_version": "business_card_ner_v1",
+    "text_length": 82,
+    "entities_found": 1
+  },
+  "recognized_text": "длексаняровия Хаймин генеральный Директор pTromens,YRPECHYONS 65 (079228? дубов\" я",
+  "entities": {
+    "PERSON": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "POSITION": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "генеральный Директор"
+      ]
+    },
+    "ORG": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "PHONE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "EMAIL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "WEBSITE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "генеральный Директор",
+      "label": "POSITION",
+      "start": 21,
+      "end": 41
+    }
+  ]
+}

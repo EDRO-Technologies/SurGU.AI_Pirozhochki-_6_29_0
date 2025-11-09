@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "source_image": "images/card_05.jpg",
+    "image_name": "card_05.jpg",
+    "processing_date": "2025-11-09T07:54:03.691211",
+    "model_version": "business_card_ner_v1",
+    "text_length": 142,
+    "entities_found": 3
+  },
+  "recognized_text": "Фамилия Имя Отчество должность — 0.000 \"Город, тел.: (067) 000-00-00 ул.Улица, дом 1, (066) 000-00-00, стай: www.company.ua — www.company.com.",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "Фамилия Имя"
+      ]
+    },
+    "POSITION": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ORG": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "PHONE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "EMAIL": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "www.company.com"
+      ]
+    },
+    "WEBSITE": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "www.company.ua"
+      ]
+    },
+    "SOCIAL": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "Фамилия Имя",
+      "label": "PERSON",
+      "start": 0,
+      "end": 11
+    },
+    {
+      "text": "www.company.ua",
+      "label": "WEBSITE",
+      "start": 109,
+      "end": 123
+    },
+    {
+      "text": "www.company.com",
+      "label": "EMAIL",
+      "start": 126,
+      "end": 141
+    }
+  ]
+}

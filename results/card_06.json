@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "source_image": "images/card_06.jpg",
+    "image_name": "card_06.jpg",
+    "processing_date": "2025-11-09T07:54:23.231404",
+    "model_version": "business_card_ner_v1",
+    "text_length": 97,
+    "entities_found": 5
+  },
+  "recognized_text": "ГильмутАинова Гульнара Зуфаровна юрист 1.471921 485 12 22 +1965 612 04. 51 st@gmail.com Е; goodur",
+  "entities": {
+    "PERSON": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "ГильмутАинова Гульнара"
+      ]
+    },
+    "POSITION": {
+      "found": true,
+      "count": 2,
+      "values": [
+        "юрист",
+        "goodur"
+      ]
+    },
+    "ORG": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "PHONE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "EMAIL": {
+      "found": true,
+      "count": 1,
+      "values": [
+        "st@gmail.com"
+      ]
+    },
+    "WEBSITE": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "SOCIAL": {
+      "found": true,
+      "count": 1,
+      "values": [
+        ";"
+      ]
+    },
+    "ADDRESS": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    },
+    "OTHER": {
+      "found": false,
+      "count": 0,
+      "values": "Не обнаружено"
+    }
+  },
+  "raw_entities": [
+    {
+      "text": "ГильмутАинова Гульнара",
+      "label": "PERSON",
+      "start": 0,
+      "end": 22
+    },
+    {
+      "text": "юрист",
+      "label": "POSITION",
+      "start": 33,
+      "end": 38
+    },
+    {
+      "text": "st@gmail.com",
+      "label": "EMAIL",
+      "start": 75,
+      "end": 87
+    },
+    {
+      "text": ";",
+      "label": "SOCIAL",
+      "start": 89,
+      "end": 90
+    },
+    {
+      "text": "goodur",
+      "label": "POSITION",
+      "start": 91,
+      "end": 97
+    }
+  ]
+}
